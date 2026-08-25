@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shubh Thakur | CSE (AI/ML) Student & Aspiring AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Shubh Thakur — 3rd Semester B.Tech Computer Science & Engineering (AI/ML) student. Building strong fundamentals in Java, DSA, Python, and Machine Learning.">
+  <meta name="keywords" content="Shubh Thakur, Portfolio, CSE, AI, ML, Machine Learning, Data Structures, Algorithms, LeetCode, Java, Python">
+  <meta name="author" content="Shubh Thakur">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="Shubh Thakur | CSE (AI/ML) Student Portfolio">
+  <meta property="og:description" content="CSE (AI/ML) student passionate about AI, Machine Learning, DSA, and software engineering.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Interactive Neural/Particle Canvas Background -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-ambient-glow ambient-1"></div>
+  <div class="bg-ambient-glow ambient-2"></div>
+
+  <!-- =========================================================
+       Sticky Navigation Header
+       ========================================================= -->
+  <header class="header" id="navbar">
+    <div class="container navbar">
+      <a href="#hero" class="brand-logo" aria-label="Shubh Thakur Home">
+        <span class="brand-badge">ST.</span>
+        <span class="brand-name">Shubh Thakur</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#dsa" class="nav-link">Problem Solving</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#learning" class="nav-link">Learning</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions" style="display: flex; align-items: center; gap: 1rem;">
+        <span class="nav-status" title="Actively looking for summer/fall internships">
+          <span class="pulse-dot"></span> Available for Internships
+        </span>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         1. Hero Section
+         ========================================================= -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Left: Hero Introduction -->
+          <div class="hero-content reveal visible">
+            <div class="hero-badge-row">
+              <span class="hero-status-pill">
+                <span class="pulse-dot pulse-blue"></span> 3rd Sem B.Tech CSE (AI/ML)
+              </span>
+              <span class="hero-status-pill">
+                Problem Solver
+              </span>
+            </div>
+
+            <h1 class="hero-greeting">
+              Hi, I'm <span class="gradient-text">Shubh Thakur</span> 👋
+            </h1>
+
+            <div class="hero-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 3.36 2.08 6.23 5 7.42V22h6v-4.58c2.92-1.19 5-4.06 5-7.42a8 8 0 0 0-8-8z"/></svg>
+              <span>CSE (AI/ML) Student &amp; Aspiring AI/ML Engineer</span>
+            </div>
+
+            <p class="hero-description">
+              I'm a Computer Science student passionate about Artificial Intelligence, Machine Learning, Data Structures &amp; Algorithms, and software development. I'm continuously building my programming skills and working on practical projects.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                View Projects
+              </a>
+              <a href="#contact" class="btn btn-secondary">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                Connect With Me
+              </a>
+              <a href="https://leetcode.com/u/Shubh_Thakur/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" title="View LeetCode Profile">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                LeetCode Profile ↗
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <span class="social-label">Profiles:</span>
+              <div class="social-links-list">
+                <a href="https://github.com/shubhthakur363-oss" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile" title="GitHub - @shubhthakur363-oss">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/shubh-thakur-267242381/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile" title="LinkedIn - Shubh Thakur">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="https://leetcode.com/u/Shubh_Thakur/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LeetCode Profile" title="LeetCode - Shubh_Thakur">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Developer Visual -->
+          <div class="hero-visual reveal visible">
+            <div class="code-window">
+              <div class="window-header">
+                <div class="window-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="code-tabs">
+                  <button class="code-tab active" id="code-tab-java">ShubhThakur.java</button>
+                  <button class="code-tab" id="code-tab-python">profile.py</button>
+                </div>
+                <span class="window-file-label" id="code-file-label">ShubhThakur.java</span>
+              </div>
+              <pre class="code-body"><code id="hero-code-content">// Loading developer profile...</code></pre>
+              <div class="code-meta-footer">
+                <span class="meta-status">
+                  <span class="pulse-dot"></span> Java &amp; Python Active
+                </span>
+                <span>UTF-8 • LF • 33 Solved</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. About Me Section
+         ========================================================= -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">Background</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">A focused student building rigorous computer science fundamentals.</p>
+        </div>
+
+        <div class="about-layout">
+          <!-- Text Story -->
+          <div class="about-text-card glass-card reveal">
+            <p class="about-lead">
+              "I am a B.Tech CSE (AI/ML) student currently in my 3rd semester. My main interests include Artificial Intelligence, Machine Learning, Data Structures &amp; Algorithms, programming, and software development."
+            </p>
+            <p class="about-secondary-text">
+              I am currently strengthening my Java and DSA fundamentals while exploring Python, machine learning, and data technologies. My goal is to master algorithmic problem solving and practical ML pipelines to prepare for impactful software engineering and AI internships.
+            </p>
+          </div>
+
+          <!-- 4 Small Info Cards -->
+          <div class="about-cards-grid">
+            <div class="info-card glass-card reveal-card">
+              <div class="info-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div>
+                <div class="info-card-val">3rd Semester</div>
+                <div class="info-card-label">Current Academic Level</div>
+                <div class="info-card-note">Active Core Term</div>
+              </div>
+            </div>
+
+            <div class="info-card glass-card reveal-card">
+              <div class="info-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+              </div>
+              <div>
+                <div class="info-card-val">CSE (AI/ML)</div>
+                <div class="info-card-label">Degree Track</div>
+                <div class="info-card-note">Specialized Engineering</div>
+              </div>
+            </div>
+
+            <div class="info-card glass-card reveal-card">
+              <div class="info-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 3.36 2.08 6.23 5 7.42V22h6v-4.58c2.92-1.19 5-4.06 5-7.42a8 8 0 0 0-8-8z"/></svg>
+              </div>
+              <div>
+                <div class="info-card-val">AI/ML Enthusiast</div>
+                <div class="info-card-label">Primary Interest</div>
+                <div class="info-card-note">Data &amp; Intelligent Models</div>
+              </div>
+            </div>
+
+            <div class="info-card glass-card reveal-card">
+              <div class="info-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <div class="info-card-val">DSA Learner</div>
+                <div class="info-card-label">Core Foundation</div>
+                <div class="info-card-note">Java &amp; Python Practice</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. Skills Section
+         ========================================================= -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">Technical Stack</span>
+          <h2 class="section-title">Skills &amp; <span class="gradient-text">Proficiencies</span></h2>
+          <p class="section-subtitle">A transparent breakdown of programming languages, tools, and computer science domains.</p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Dynamically populated via portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. Problem Solving (LeetCode / DSA)
+         ========================================================= -->
+    <section class="problem-solving-section" id="dsa">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">Algorithmic Practice</span>
+          <h2 class="section-title">Problem <span class="gradient-text">Solving</span></h2>
+          <p class="section-subtitle">Tracking genuine, verified DSA problem-solving stats from LeetCode.</p>
+        </div>
+
+        <div class="dsa-showcase-card glass-card reveal">
+          <div class="dsa-grid">
+            
+            <!-- Left: Stat numbers & breakdown -->
+            <div class="dsa-stats-col">
+              <div class="stat-hero-box stat-box">
+                <span class="stat-number-giant stat-number" id="stat-total-solved">33+</span>
+                <span class="stat-hero-label">Problems Solved on LeetCode</span>
+              </div>
+
+              <div class="dsa-breakdown-box">
+                <div class="breakdown-row">
+                  <div class="lang-tag">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.5h-2v-2h2zm0-4h-2V7h2z"/></svg>
+                    <span>Python</span>
+                  </div>
+                  <span class="lang-count"><span id="stat-py-solved">22</span> Solved</span>
+                </div>
+
+                <div class="breakdown-row">
+                  <div class="lang-tag">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.5h-2v-2h2zm0-4h-2V7h2z"/></svg>
+                    <span>Java</span>
+                  </div>
+                  <span class="lang-count"><span id="stat-java-solved">11</span> Solved</span>
+                </div>
+
+                <div class="progress-bar-container" title="Language distribution: 67% Python, 33% Java">
+                  <div class="progress-py" id="bar-py-progress" style="width: 67%;"></div>
+                  <div class="progress-java" id="bar-java-progress" style="width: 33%;"></div>
+                </div>
+              </div>
+
+              <p class="dsa-note">
+                "Currently improving my problem-solving and DSA skills through consistent LeetCode practice."
+              </p>
+
+              <div>
+                <a href="https://leetcode.com/u/Shubh_Thakur/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  View My LeetCode Profile
+                </a>
+              </div>
+            </div>
+
+            <!-- Right: Skills / Topics practiced -->
+            <div class="dsa-skills-col">
+              <h3 class="dsa-skills-title">Active Topic &amp; Pattern Coverage</h3>
+              <div class="dsa-tags-grid" id="dsa-skills-tags">
+                <!-- Injected via main.js -->
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. Projects Section
+         ========================================================= -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">Portfolio Showcase</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Real public repositories alongside upcoming development builds.</p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Dynamically populated via portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. Education Timeline
+         ========================================================= -->
+    <section class="education-section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">Academic Track</span>
+          <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+          <p class="section-subtitle">Undergraduate computer science and artificial intelligence curriculum.</p>
+        </div>
+
+        <div class="timeline-container" id="education-timeline">
+          <!-- Dynamically populated via portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. What I'm Learning Section
+         ========================================================= -->
+    <section class="learning-section" id="learning">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">Continuous Growth</span>
+          <h2 class="section-title">What I'm <span class="gradient-text">Learning</span></h2>
+          <p class="section-subtitle">Actively mastering computer science concepts, tools, and machine learning libraries.</p>
+        </div>
+
+        <div class="learning-grid" id="learning-grid">
+          <!-- Dynamically populated via portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. Certifications & Achievements Section
+         ========================================================= -->
+    <section class="cert-section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">Milestones</span>
+          <h2 class="section-title">Certifications &amp; <span class="gradient-text">Achievements</span></h2>
+          <p class="section-subtitle">Dedicated milestones and upcoming certifications currently in progress.</p>
+        </div>
+
+        <div class="cert-grid" id="cert-grid">
+          <!-- Dynamically populated via portfolio-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. Contact Section ("Let's Connect")
+         ========================================================= -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">Get In Touch</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">I'm always interested in connecting with developers, students, recruiters, and people working in AI and technology.</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Left: Direct Links Stack -->
+          <div class="contact-info-card glass-card reveal">
+            <h3 style="font-size: 1.35rem; margin-bottom: 0.75rem;">Direct Reach</h3>
+            <p class="contact-lead">
+              Feel free to connect on professional platforms or send a direct message.
+            </p>
+
+            <div class="contact-links-stack">
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/shubh-thakur-267242381/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-item-left">
+                  <div class="contact-item-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-item-name">LinkedIn</div>
+                    <div class="contact-item-val">shubh-thakur-267242381</div>
+                  </div>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com/shubhthakur363-oss" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-item-left">
+                  <div class="contact-item-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-item-name">GitHub</div>
+                    <div class="contact-item-val">shubhthakur363-oss</div>
+                  </div>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+
+              <!-- LeetCode -->
+              <a href="https://leetcode.com/u/Shubh_Thakur/" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-item-left">
+                  <div class="contact-item-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-item-name">LeetCode</div>
+                    <div class="contact-item-val">Shubh_Thakur</div>
+                  </div>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+
+              <!-- Email -->
+              <a href="#" id="copy-email-btn" class="contact-link-item" title="Click to copy email address">
+                <div class="contact-item-left">
+                  <div class="contact-item-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-item-name">Email Address</div>
+                    <div class="contact-item-val"><span class="placeholder-highlight">[Add Email]</span></div>
+                  </div>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Quick Message Form -->
+          <div class="contact-form-card glass-card reveal">
+            <h3 style="font-size: 1.35rem; margin-bottom: 1.25rem;">Send a Quick Message</h3>
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="form-name" class="form-label">Your Name</label>
+                <input type="text" id="form-name" class="form-control" placeholder="e.g. Alex Morgan" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email" class="form-label">Your Email</label>
+                <input type="email" id="form-email" class="form-control" placeholder="e.g. alex@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message</label>
+                <textarea id="form-message" class="form-control" placeholder="Hi Shubh, I'd like to connect regarding an internship opportunity..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Send Message
+              </button>
+              <div class="form-success-banner" id="form-success-state">
+                ✓ Message simulated successfully! Thanks for reaching out.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       Footer
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand-col">
+        <div class="brand-logo">
+          <span class="brand-badge">ST.</span>
+          <span class="brand-name">Shubh Thakur</span>
+        </div>
+        <div class="footer-sub">B.Tech CSE (AI/ML) • Problem Solver</div>
+      </div>
+
+      <div class="footer-note">
+        Built with clean HTML, CSS &amp; JavaScript. No fake metrics.
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="https://github.com/shubhthakur363-oss" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://github.com/shubhthakur363-oss/portfolio" target="_blank" rel="noopener noreferrer">Source Code</a></li>
+        <li><a href="https://www.linkedin.com/in/shubh-thakur-267242381/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://leetcode.com/u/Shubh_Thakur/" target="_blank" rel="noopener noreferrer">LeetCode</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Popup -->
+  <div class="toast-container" id="toast">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+    <span class="toast-msg">Notification</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/canvas-bg.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
